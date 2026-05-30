@@ -1,0 +1,6 @@
+{
+  "name": "GTA Retro City",
+  "description": "An action-packed 2D top-down retro GTA-inspired arcade game featuring high-stakes missions, vehicle hijacking, a fully loaded arsenal of weapons, and intense police pursuits!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
